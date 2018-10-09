@@ -1,24 +1,24 @@
 Refactor name
-⇧ F6'
-Multi select
-⇧ Alt'
+`⇧ F6`
+Multiple select
+`⇧ Alt`
 Open class file
-⌘ ⇧ O
+`⌘ ⇧ O`
 Search usage
-Alt F7
+`Alt F7`
 Format code
-Alt ⌘ L
+`Alt ⌘ L`
 Optimize imports
-Ctrl Alt O
+`Ctrl Alt O`
 Delete line
-⌘ ←
+`⌘ ←`
 Duplicate Line
-⌘ D
+`⌘ D`
 Open IDE preferences
-⌘ ,
+`⌘ ,`
 Reformat Code
-Alt ⇧ ⌘ L
+`Alt ⇧ ⌘ L`
 Generate test
-Alt Enter
+`Alt Enter`
 Run test
-⇧ Ctrl R
+`⇧ Ctrl R`
