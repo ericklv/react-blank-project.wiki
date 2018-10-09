@@ -1,6 +1,6 @@
 * Home
-* WebStorm
-* Intellij
+* IDE/WebStorm
+* IDE/Intellij
 * Components Folder
 * Firebase Folder
 * Pages Folder
