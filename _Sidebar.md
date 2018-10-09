@@ -1,5 +1,5 @@
 * [Home](https://github.com/ericklv/react-blank-project/wiki)
-* [IDE/WebStorm](https://telacreiste.we)
+* [IDE/WebStorm](#)
 * [IDE/Intellij](https://github.com/ericklv/react-blank-project/wiki/Intellij-Shortcuts)
 * Components Folder
 * Firebase Folder
