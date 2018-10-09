@@ -1,8 +1,8 @@
-|  ##Action |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+|  Action |Shortcut   |
+|---|:---:|
+| Refactor name |`⇧ F6` |
+|   |   |
+|   |   |
 ### Refactor name
 `⇧ F6`
 ### Multiple select
